@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Install PhoneBox Custom</title><link rel="icon" href="../custom-icon.svg"><style>
+:root { --bg: #07090d; --panel: #10141b; --line: #232a35; --text: #eef2f6; --muted: #a5aebc; --accent: #f49275; --warn: #f59e0b; color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 16px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; min-height: 100vh; }
+.wrap { max-width: 520px; margin: 0 auto; padding: 32px 16px; }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+header img { width: 48px; height: 48px; }
+h1 { font-size: 24px; line-height: 1.2; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-bottom: 14px; }
+.card h2 { font-size: 18px; margin-bottom: 6px; }
+.muted { color: var(--muted); font-size: 14px; }
+.btn { display: block; text-align: center; text-decoration: none; font-weight: 600; border-radius: 12px; padding: 14px; margin-top: 14px; }
+.primary { background: var(--accent); color: #201812; }
+.secondary { border: 1px solid var(--line); color: var(--text); }
+.warn { color: var(--warn); }
+code { font-size: 13px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: var(--accent); color: #201812; }
+#hosts { overflow-wrap: anywhere; }
+.credit { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+</style></head><body><main class="wrap">
+<header><img src="../custom-icon.svg" alt=""><h1>Aniket’s PhoneBox</h1></header>
+<div class="card"><h2>Install PhoneBox Custom</h2><p class="muted">Custom build 4 · Android 0.9.27-custom.4</p>
+<a class="btn primary" href="../PhoneBox-Custom.apk" download>Download PhoneBox Custom</a>
+<p class="muted" style="margin-top:16px">Open the downloaded APK on your tablet. If asked, allow your browser to install it, then tap <b>Update</b> or <b>Install</b>.</p>
+<p class="muted" style="margin-top:12px">Already have PhoneBox Custom? Update it in place to keep your pairing. This uses a different package from the original PhoneBox.</p></div>
+<div class="card"><h2>Connect your computer</h2><p class="muted">Keep the tablet and computer on the same Wi-Fi. In the computer’s PhoneBox settings, open <b>General → Wi-Fi &amp; Tailscale → Pair a phone over Wi-Fi</b>. Scan the pairing QR and tap <b>Open in PhoneBox Custom</b>.</p><p class="muted" style="margin-top:12px">The custom app has a coral icon and a <b>CUSTOM · build 4</b> badge near the clock. Tap the name beside the badge to see the installed Android version.</p></div>
+<p class="muted credit">A personal fork of <a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener noreferrer">PhoneBox by Ersin Koç</a>, under the <a href="../LICENSE">MIT license</a>. <a href="https://github.com/AniketRaj314/phonebox" target="_blank" rel="noopener noreferrer">View this fork</a>.</p>
+</main></body></html>
